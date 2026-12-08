@@ -1,6 +1,6 @@
 <com.local.entities.ProjectDesdac>
   <YYqi7YMkywwjRFe5Kim>C:\Users\lucia\OneDrive\Documentos\spn_artigo_mercury_5.xml</YYqi7YMkywwjRFe5Kim>
-  <mO9gdYnZSuJR1LmL3vFI>false</mO9gdYnZSuJR1LmL3vFI>
+  <mO9gdYnZSuJR1LmL3vFI>true</mO9gdYnZSuJR1LmL3vFI>
   <FDXD43pkpmKenzTqtw4q>spn_artigo_mercury_5</FDXD43pkpmKenzTqtw4q>
   <ZhtdCmZro6yfqW1YjvaY>5.3.1</ZhtdCmZro6yfqW1YjvaY>
   <FWOWpURpNuQYsTRburJT/>
@@ -884,8 +884,8 @@
         <Szzuzda1Wy8znaA6m5P>15</Szzuzda1Wy8znaA6m5P>
         <YYqi7YMkywwjRFe5Kim>14</YYqi7YMkywwjRFe5Kim>
         <mO9gdYnZSuJR1LmL3vFI>0</mO9gdYnZSuJR1LmL3vFI>
-        <FDXD43pkpmKenzTqtw4q>8</FDXD43pkpmKenzTqtw4q>
-        <ZhtdCmZro6yfqW1YjvaY>8</ZhtdCmZro6yfqW1YjvaY>
+        <FDXD43pkpmKenzTqtw4q>10</FDXD43pkpmKenzTqtw4q>
+        <ZhtdCmZro6yfqW1YjvaY>7</ZhtdCmZro6yfqW1YjvaY>
         <jbFGuZwO3YVVN4TUFxMv>
           <abcde.A2MdclfIIoMRhyjDBH22>
             <Szzuzda1Wy8znaA6m5P>P_OBS_SLOT</Szzuzda1Wy8znaA6m5P>
@@ -903,8 +903,8 @@
               <Szzuzda1Wy8znaA6m5P>15</Szzuzda1Wy8znaA6m5P>
               <YYqi7YMkywwjRFe5Kim>14</YYqi7YMkywwjRFe5Kim>
               <mO9gdYnZSuJR1LmL3vFI>0</mO9gdYnZSuJR1LmL3vFI>
-              <FDXD43pkpmKenzTqtw4q>8</FDXD43pkpmKenzTqtw4q>
-              <ZhtdCmZro6yfqW1YjvaY>8</ZhtdCmZro6yfqW1YjvaY>
+              <FDXD43pkpmKenzTqtw4q>10</FDXD43pkpmKenzTqtw4q>
+              <ZhtdCmZro6yfqW1YjvaY>7</ZhtdCmZro6yfqW1YjvaY>
               <jbFGuZwO3YVVN4TUFxMv>
                 <abcde.A2MdclfIIoMRhyjDBH22 reference="../../.."/>
                 <abcde.A2MdclfIIoMRhyjDBH22>
@@ -2551,15 +2551,15 @@
                     </abcde.PZevL9oYvuu91svdaxo>
                   </jbFGuZwO3YVVN4TUFxMv>
                   <LCIws3JWF5lWCjhafOk class="java.awt.geom.Point2D$Double">
-                    <x>13.94</x>
-                    <y>2.92</y>
+                    <x>14.793333333333333</x>
+                    <y>2.94</y>
                   </LCIws3JWF5lWCjhafOk>
                   <KuQjagj4MdTpQIi0Ohsd>8.0</KuQjagj4MdTpQIi0Ohsd>
                   <Z0WbnSGepwFh9BHWDA0g>43.0</Z0WbnSGepwFh9BHWDA0g>
                   <TdOCYFwdcKS9F2mYfYmM>0</TdOCYFwdcKS9F2mYfYmM>
                   <Szzuzda1Wy8znaA6m5P>1</Szzuzda1Wy8znaA6m5P>
                   <YYqi7YMkywwjRFe5Kim></YYqi7YMkywwjRFe5Kim>
-                  <mO9gdYnZSuJR1LmL3vFI>0.003148443361</mO9gdYnZSuJR1LmL3vFI>
+                  <mO9gdYnZSuJR1LmL3vFI>0.4</mO9gdYnZSuJR1LmL3vFI>
                 </abcde.s8jXmKxOtmi7wz3cqMfS>
                 <abcde.s8jXmKxOtmi7wz3cqMfS>
                   <Szzuzda1Wy8znaA6m5P defined-in="abcde.HsEpPsQMaYq5MsDD3JIJ">T_CONSENSUS_ABSTAIN</Szzuzda1Wy8znaA6m5P>
@@ -2644,15 +2644,15 @@
                     </abcde.PZevL9oYvuu91svdaxo>
                   </jbFGuZwO3YVVN4TUFxMv>
                   <LCIws3JWF5lWCjhafOk class="java.awt.geom.Point2D$Double">
-                    <x>14.82</x>
-                    <y>2.96</y>
+                    <x>13.886666666666667</x>
+                    <y>2.88</y>
                   </LCIws3JWF5lWCjhafOk>
                   <KuQjagj4MdTpQIi0Ohsd>8.0</KuQjagj4MdTpQIi0Ohsd>
                   <Z0WbnSGepwFh9BHWDA0g>43.0</Z0WbnSGepwFh9BHWDA0g>
                   <TdOCYFwdcKS9F2mYfYmM>0</TdOCYFwdcKS9F2mYfYmM>
                   <Szzuzda1Wy8znaA6m5P>1</Szzuzda1Wy8znaA6m5P>
                   <YYqi7YMkywwjRFe5Kim></YYqi7YMkywwjRFe5Kim>
-                  <mO9gdYnZSuJR1LmL3vFI>0.064581818093</mO9gdYnZSuJR1LmL3vFI>
+                  <mO9gdYnZSuJR1LmL3vFI>0.2</mO9gdYnZSuJR1LmL3vFI>
                 </abcde.s8jXmKxOtmi7wz3cqMfS>
                 <abcde.s8jXmKxOtmi7wz3cqMfS>
                   <Szzuzda1Wy8znaA6m5P defined-in="abcde.HsEpPsQMaYq5MsDD3JIJ">T_CONSENSUS_ACCEPT</Szzuzda1Wy8znaA6m5P>
@@ -2715,7 +2715,7 @@
                   <TdOCYFwdcKS9F2mYfYmM>0</TdOCYFwdcKS9F2mYfYmM>
                   <Szzuzda1Wy8znaA6m5P>1</Szzuzda1Wy8znaA6m5P>
                   <YYqi7YMkywwjRFe5Kim></YYqi7YMkywwjRFe5Kim>
-                  <mO9gdYnZSuJR1LmL3vFI>0.932269738546</mO9gdYnZSuJR1LmL3vFI>
+                  <mO9gdYnZSuJR1LmL3vFI>0.4</mO9gdYnZSuJR1LmL3vFI>
                 </abcde.s8jXmKxOtmi7wz3cqMfS>
                 <abcde.D0ykUwKwqzv341NC8ghj>
                   <Szzuzda1Wy8znaA6m5P defined-in="abcde.HsEpPsQMaYq5MsDD3JIJ">T_PAYS</Szzuzda1Wy8znaA6m5P>
@@ -2957,15 +2957,15 @@
                 <abcde.Xii9lKUsPozVtyjSrf8u>
                   <Szzuzda1Wy8znaA6m5P>T_CONSENSUS_REJECT</Szzuzda1Wy8znaA6m5P>
                   <YYqi7YMkywwjRFe5Kim class="java.awt.geom.Point2D$Double">
-                    <x>13.983636363636363</x>
-                    <y>3.486666666666667</y>
+                    <x>14.836969696969696</x>
+                    <y>3.506666666666667</y>
                   </YYqi7YMkywwjRFe5Kim>
                 </abcde.Xii9lKUsPozVtyjSrf8u>
                 <abcde.Xii9lKUsPozVtyjSrf8u>
                   <Szzuzda1Wy8znaA6m5P>T_CONSENSUS_ABSTAIN</Szzuzda1Wy8znaA6m5P>
                   <YYqi7YMkywwjRFe5Kim class="java.awt.geom.Point2D$Double">
-                    <x>14.863636363636363</x>
-                    <y>3.526666666666667</y>
+                    <x>13.93030303030303</x>
+                    <y>3.4466666666666668</y>
                   </YYqi7YMkywwjRFe5Kim>
                 </abcde.Xii9lKUsPozVtyjSrf8u>
                 <abcde.Xii9lKUsPozVtyjSrf8u>
@@ -3335,6 +3335,247 @@
                   </ZhtdCmZro6yfqW1YjvaY>
                   <yWmtn6d2doiKX4QxaSdU></yWmtn6d2doiKX4QxaSdU>
                 </abcde.EUvYgVl5kneaSPSsWHDb>
+                <abcde.EUvYgVl5kneaSPSsWHDb>
+                  <Szzuzda1Wy8znaA6m5P>mrt</Szzuzda1Wy8znaA6m5P>
+                  <YYqi7YMkywwjRFe5Kim>
+                    <mO9gdYnZSuJR1LmL3vFI>
+                      <mO9gdYnZSuJR1LmL3vFI>
+                        <Szzuzda1Wy8znaA6m5P>
+                          <mO9gdYnZSuJR1LmL3vFI>
+                            <YYqi7YMkywwjRFe5Kim>
+                              <Szzuzda1Wy8znaA6m5P>
+                                <FDXD43pkpmKenzTqtw4q>
+                                  <mO9gdYnZSuJR1LmL3vFI>
+                                    <Szzuzda1Wy8znaA6m5P>
+                                      <Szzuzda1Wy8znaA6m5P>
+                                        <Szzuzda1Wy8znaA6m5P>P_PRACTICE</Szzuzda1Wy8znaA6m5P>
+                                        <YYqi7YMkywwjRFe5Kim>false</YYqi7YMkywwjRFe5Kim>
+                                      </Szzuzda1Wy8znaA6m5P>
+                                    </Szzuzda1Wy8znaA6m5P>
+                                  </mO9gdYnZSuJR1LmL3vFI>
+                                </FDXD43pkpmKenzTqtw4q>
+                              </Szzuzda1Wy8znaA6m5P>
+                              <YYqi7YMkywwjRFe5Kim/>
+                              <mO9gdYnZSuJR1LmL3vFI>0.0</mO9gdYnZSuJR1LmL3vFI>
+                            </YYqi7YMkywwjRFe5Kim>
+                          </mO9gdYnZSuJR1LmL3vFI>
+                        </Szzuzda1Wy8znaA6m5P>
+                      </mO9gdYnZSuJR1LmL3vFI>
+                      <FDXD43pkpmKenzTqtw4q>
+                        <YYqi7YMkywwjRFe5Kim>+</YYqi7YMkywwjRFe5Kim>
+                      </FDXD43pkpmKenzTqtw4q>
+                      <ZhtdCmZro6yfqW1YjvaY>
+                        <mO9gdYnZSuJR1LmL3vFI>
+                          <Szzuzda1Wy8znaA6m5P>
+                            <mO9gdYnZSuJR1LmL3vFI>
+                              <YYqi7YMkywwjRFe5Kim>
+                                <Szzuzda1Wy8znaA6m5P>
+                                  <FDXD43pkpmKenzTqtw4q>
+                                    <mO9gdYnZSuJR1LmL3vFI>
+                                      <Szzuzda1Wy8znaA6m5P>
+                                        <Szzuzda1Wy8znaA6m5P>
+                                          <Szzuzda1Wy8znaA6m5P>P_IMG_PROCESS</Szzuzda1Wy8znaA6m5P>
+                                          <YYqi7YMkywwjRFe5Kim>false</YYqi7YMkywwjRFe5Kim>
+                                        </Szzuzda1Wy8znaA6m5P>
+                                      </Szzuzda1Wy8znaA6m5P>
+                                    </mO9gdYnZSuJR1LmL3vFI>
+                                  </FDXD43pkpmKenzTqtw4q>
+                                </Szzuzda1Wy8znaA6m5P>
+                                <YYqi7YMkywwjRFe5Kim/>
+                                <mO9gdYnZSuJR1LmL3vFI>0.0</mO9gdYnZSuJR1LmL3vFI>
+                              </YYqi7YMkywwjRFe5Kim>
+                            </mO9gdYnZSuJR1LmL3vFI>
+                          </Szzuzda1Wy8znaA6m5P>
+                        </mO9gdYnZSuJR1LmL3vFI>
+                        <FDXD43pkpmKenzTqtw4q>
+                          <YYqi7YMkywwjRFe5Kim>+</YYqi7YMkywwjRFe5Kim>
+                        </FDXD43pkpmKenzTqtw4q>
+                        <ZhtdCmZro6yfqW1YjvaY>
+                          <mO9gdYnZSuJR1LmL3vFI>
+                            <Szzuzda1Wy8znaA6m5P>
+                              <mO9gdYnZSuJR1LmL3vFI>
+                                <YYqi7YMkywwjRFe5Kim>
+                                  <Szzuzda1Wy8znaA6m5P>
+                                    <FDXD43pkpmKenzTqtw4q>
+                                      <mO9gdYnZSuJR1LmL3vFI>
+                                        <Szzuzda1Wy8znaA6m5P>
+                                          <Szzuzda1Wy8znaA6m5P>
+                                            <Szzuzda1Wy8znaA6m5P>P_VALIDATE_EVIDENCE</Szzuzda1Wy8znaA6m5P>
+                                            <YYqi7YMkywwjRFe5Kim>false</YYqi7YMkywwjRFe5Kim>
+                                          </Szzuzda1Wy8znaA6m5P>
+                                        </Szzuzda1Wy8znaA6m5P>
+                                      </mO9gdYnZSuJR1LmL3vFI>
+                                    </FDXD43pkpmKenzTqtw4q>
+                                  </Szzuzda1Wy8znaA6m5P>
+                                  <YYqi7YMkywwjRFe5Kim/>
+                                  <mO9gdYnZSuJR1LmL3vFI>0.0</mO9gdYnZSuJR1LmL3vFI>
+                                </YYqi7YMkywwjRFe5Kim>
+                              </mO9gdYnZSuJR1LmL3vFI>
+                            </Szzuzda1Wy8znaA6m5P>
+                          </mO9gdYnZSuJR1LmL3vFI>
+                          <FDXD43pkpmKenzTqtw4q>
+                            <YYqi7YMkywwjRFe5Kim>+</YYqi7YMkywwjRFe5Kim>
+                          </FDXD43pkpmKenzTqtw4q>
+                          <ZhtdCmZro6yfqW1YjvaY>
+                            <mO9gdYnZSuJR1LmL3vFI>
+                              <Szzuzda1Wy8znaA6m5P>
+                                <mO9gdYnZSuJR1LmL3vFI>
+                                  <YYqi7YMkywwjRFe5Kim>
+                                    <Szzuzda1Wy8znaA6m5P>
+                                      <FDXD43pkpmKenzTqtw4q>
+                                        <mO9gdYnZSuJR1LmL3vFI>
+                                          <Szzuzda1Wy8znaA6m5P>
+                                            <Szzuzda1Wy8znaA6m5P>
+                                              <Szzuzda1Wy8znaA6m5P>P_ORACLE_INPUT</Szzuzda1Wy8znaA6m5P>
+                                              <YYqi7YMkywwjRFe5Kim>false</YYqi7YMkywwjRFe5Kim>
+                                            </Szzuzda1Wy8znaA6m5P>
+                                          </Szzuzda1Wy8znaA6m5P>
+                                        </mO9gdYnZSuJR1LmL3vFI>
+                                      </FDXD43pkpmKenzTqtw4q>
+                                    </Szzuzda1Wy8znaA6m5P>
+                                    <YYqi7YMkywwjRFe5Kim/>
+                                    <mO9gdYnZSuJR1LmL3vFI>0.0</mO9gdYnZSuJR1LmL3vFI>
+                                  </YYqi7YMkywwjRFe5Kim>
+                                </mO9gdYnZSuJR1LmL3vFI>
+                              </Szzuzda1Wy8znaA6m5P>
+                            </mO9gdYnZSuJR1LmL3vFI>
+                            <FDXD43pkpmKenzTqtw4q>
+                              <YYqi7YMkywwjRFe5Kim>+</YYqi7YMkywwjRFe5Kim>
+                            </FDXD43pkpmKenzTqtw4q>
+                            <ZhtdCmZro6yfqW1YjvaY>
+                              <mO9gdYnZSuJR1LmL3vFI>
+                                <Szzuzda1Wy8znaA6m5P>
+                                  <mO9gdYnZSuJR1LmL3vFI>
+                                    <YYqi7YMkywwjRFe5Kim>
+                                      <Szzuzda1Wy8znaA6m5P>
+                                        <FDXD43pkpmKenzTqtw4q>
+                                          <mO9gdYnZSuJR1LmL3vFI>
+                                            <Szzuzda1Wy8znaA6m5P>
+                                              <Szzuzda1Wy8znaA6m5P>
+                                                <Szzuzda1Wy8znaA6m5P>P_WAITING_LEDGER</Szzuzda1Wy8znaA6m5P>
+                                                <YYqi7YMkywwjRFe5Kim>false</YYqi7YMkywwjRFe5Kim>
+                                              </Szzuzda1Wy8znaA6m5P>
+                                            </Szzuzda1Wy8znaA6m5P>
+                                          </mO9gdYnZSuJR1LmL3vFI>
+                                        </FDXD43pkpmKenzTqtw4q>
+                                      </Szzuzda1Wy8znaA6m5P>
+                                      <YYqi7YMkywwjRFe5Kim/>
+                                      <mO9gdYnZSuJR1LmL3vFI>0.0</mO9gdYnZSuJR1LmL3vFI>
+                                    </YYqi7YMkywwjRFe5Kim>
+                                  </mO9gdYnZSuJR1LmL3vFI>
+                                </Szzuzda1Wy8znaA6m5P>
+                              </mO9gdYnZSuJR1LmL3vFI>
+                              <FDXD43pkpmKenzTqtw4q>
+                                <YYqi7YMkywwjRFe5Kim>+</YYqi7YMkywwjRFe5Kim>
+                              </FDXD43pkpmKenzTqtw4q>
+                              <ZhtdCmZro6yfqW1YjvaY>
+                                <Szzuzda1Wy8znaA6m5P>
+                                  <mO9gdYnZSuJR1LmL3vFI>
+                                    <YYqi7YMkywwjRFe5Kim>
+                                      <Szzuzda1Wy8znaA6m5P>
+                                        <FDXD43pkpmKenzTqtw4q>
+                                          <mO9gdYnZSuJR1LmL3vFI>
+                                            <Szzuzda1Wy8znaA6m5P>
+                                              <Szzuzda1Wy8znaA6m5P>
+                                                <Szzuzda1Wy8znaA6m5P>P_OUTCOME</Szzuzda1Wy8znaA6m5P>
+                                                <YYqi7YMkywwjRFe5Kim>false</YYqi7YMkywwjRFe5Kim>
+                                              </Szzuzda1Wy8znaA6m5P>
+                                            </Szzuzda1Wy8znaA6m5P>
+                                          </mO9gdYnZSuJR1LmL3vFI>
+                                        </FDXD43pkpmKenzTqtw4q>
+                                      </Szzuzda1Wy8znaA6m5P>
+                                      <YYqi7YMkywwjRFe5Kim/>
+                                      <mO9gdYnZSuJR1LmL3vFI>0.0</mO9gdYnZSuJR1LmL3vFI>
+                                    </YYqi7YMkywwjRFe5Kim>
+                                  </mO9gdYnZSuJR1LmL3vFI>
+                                </Szzuzda1Wy8znaA6m5P>
+                              </ZhtdCmZro6yfqW1YjvaY>
+                            </ZhtdCmZro6yfqW1YjvaY>
+                          </ZhtdCmZro6yfqW1YjvaY>
+                        </ZhtdCmZro6yfqW1YjvaY>
+                      </ZhtdCmZro6yfqW1YjvaY>
+                    </mO9gdYnZSuJR1LmL3vFI>
+                    <FDXD43pkpmKenzTqtw4q>
+                      <YYqi7YMkywwjRFe5Kim>/</YYqi7YMkywwjRFe5Kim>
+                    </FDXD43pkpmKenzTqtw4q>
+                    <ZhtdCmZro6yfqW1YjvaY>
+                      <mO9gdYnZSuJR1LmL3vFI>
+                        <Szzuzda1Wy8znaA6m5P>
+                          <Szzuzda1Wy8znaA6m5P>
+                            <Szzuzda1Wy8znaA6m5P>1</Szzuzda1Wy8znaA6m5P>
+                          </Szzuzda1Wy8znaA6m5P>
+                        </Szzuzda1Wy8znaA6m5P>
+                      </mO9gdYnZSuJR1LmL3vFI>
+                      <FDXD43pkpmKenzTqtw4q>
+                        <YYqi7YMkywwjRFe5Kim>/</YYqi7YMkywwjRFe5Kim>
+                      </FDXD43pkpmKenzTqtw4q>
+                      <ZhtdCmZro6yfqW1YjvaY>
+                        <Szzuzda1Wy8znaA6m5P>
+                          <YYqi7YMkywwjRFe5Kim>
+                            <Szzuzda1Wy8znaA6m5P>
+                              <Szzuzda1Wy8znaA6m5P>mean_interarrival_s</Szzuzda1Wy8znaA6m5P>
+                              <YYqi7YMkywwjRFe5Kim>false</YYqi7YMkywwjRFe5Kim>
+                            </Szzuzda1Wy8znaA6m5P>
+                          </YYqi7YMkywwjRFe5Kim>
+                        </Szzuzda1Wy8znaA6m5P>
+                      </ZhtdCmZro6yfqW1YjvaY>
+                    </ZhtdCmZro6yfqW1YjvaY>
+                  </YYqi7YMkywwjRFe5Kim>
+                  <mO9gdYnZSuJR1LmL3vFI>((E{#P_PRACTICE}) + (E{#P_IMG_PROCESS}) + (E{#P_VALIDATE_EVIDENCE}) + (E{#P_ORACLE_INPUT}) + (E{#P_WAITING_LEDGER}) + (E{#P_OUTCOME}))/(1/mean_interarrival_s)</mO9gdYnZSuJR1LmL3vFI>
+                  <FDXD43pkpmKenzTqtw4q></FDXD43pkpmKenzTqtw4q>
+                  <ZhtdCmZro6yfqW1YjvaY class="java.awt.geom.Point2D$Double">
+                    <x>5.666666666666667</x>
+                    <y>5.04</y>
+                  </ZhtdCmZro6yfqW1YjvaY>
+                  <yWmtn6d2doiKX4QxaSdU></yWmtn6d2doiKX4QxaSdU>
+                </abcde.EUvYgVl5kneaSPSsWHDb>
+                <abcde.EUvYgVl5kneaSPSsWHDb>
+                  <Szzuzda1Wy8znaA6m5P>througput_ledger</Szzuzda1Wy8znaA6m5P>
+                  <YYqi7YMkywwjRFe5Kim>
+                    <mO9gdYnZSuJR1LmL3vFI>
+                      <Szzuzda1Wy8znaA6m5P>
+                        <mO9gdYnZSuJR1LmL3vFI>
+                          <YYqi7YMkywwjRFe5Kim>
+                            <Szzuzda1Wy8znaA6m5P>
+                              <FDXD43pkpmKenzTqtw4q>
+                                <mO9gdYnZSuJR1LmL3vFI>
+                                  <Szzuzda1Wy8znaA6m5P>
+                                    <Szzuzda1Wy8znaA6m5P>
+                                      <Szzuzda1Wy8znaA6m5P>P_WAITING_LEDGER</Szzuzda1Wy8znaA6m5P>
+                                      <YYqi7YMkywwjRFe5Kim>false</YYqi7YMkywwjRFe5Kim>
+                                    </Szzuzda1Wy8znaA6m5P>
+                                  </Szzuzda1Wy8znaA6m5P>
+                                </mO9gdYnZSuJR1LmL3vFI>
+                              </FDXD43pkpmKenzTqtw4q>
+                            </Szzuzda1Wy8znaA6m5P>
+                            <YYqi7YMkywwjRFe5Kim/>
+                            <mO9gdYnZSuJR1LmL3vFI>0.0</mO9gdYnZSuJR1LmL3vFI>
+                          </YYqi7YMkywwjRFe5Kim>
+                        </mO9gdYnZSuJR1LmL3vFI>
+                      </Szzuzda1Wy8znaA6m5P>
+                    </mO9gdYnZSuJR1LmL3vFI>
+                    <FDXD43pkpmKenzTqtw4q>
+                      <YYqi7YMkywwjRFe5Kim>/</YYqi7YMkywwjRFe5Kim>
+                    </FDXD43pkpmKenzTqtw4q>
+                    <ZhtdCmZro6yfqW1YjvaY>
+                      <Szzuzda1Wy8znaA6m5P>
+                        <YYqi7YMkywwjRFe5Kim>
+                          <Szzuzda1Wy8znaA6m5P>
+                            <Szzuzda1Wy8znaA6m5P>mean_ledger_finality_s</Szzuzda1Wy8znaA6m5P>
+                            <YYqi7YMkywwjRFe5Kim>false</YYqi7YMkywwjRFe5Kim>
+                          </Szzuzda1Wy8znaA6m5P>
+                        </YYqi7YMkywwjRFe5Kim>
+                      </Szzuzda1Wy8znaA6m5P>
+                    </ZhtdCmZro6yfqW1YjvaY>
+                  </YYqi7YMkywwjRFe5Kim>
+                  <mO9gdYnZSuJR1LmL3vFI>E{#P_WAITING_LEDGER}/mean_ledger_finality_s</mO9gdYnZSuJR1LmL3vFI>
+                  <FDXD43pkpmKenzTqtw4q></FDXD43pkpmKenzTqtw4q>
+                  <ZhtdCmZro6yfqW1YjvaY class="java.awt.geom.Point2D$Double">
+                    <x>6.94</x>
+                    <y>5.333333333333333</y>
+                  </ZhtdCmZro6yfqW1YjvaY>
+                  <yWmtn6d2doiKX4QxaSdU></yWmtn6d2doiKX4QxaSdU>
+                </abcde.EUvYgVl5kneaSPSsWHDb>
               </KuQjagj4MdTpQIi0Ohsd>
               <Z0WbnSGepwFh9BHWDA0g>
                 <abcde.jUXk7RQuOGb3SdQtr4pr>
@@ -3384,16 +3625,6 @@
                   <FDXD43pkpmKenzTqtw4q class="java.awt.geom.Point2D$Double">
                     <x>0.4266666666666667</x>
                     <y>5.74</y>
-                  </FDXD43pkpmKenzTqtw4q>
-                  <ZhtdCmZro6yfqW1YjvaY></ZhtdCmZro6yfqW1YjvaY>
-                </abcde.jUXk7RQuOGb3SdQtr4pr>
-                <abcde.jUXk7RQuOGb3SdQtr4pr>
-                  <Szzuzda1Wy8znaA6m5P>mean__ledger_finality_s</Szzuzda1Wy8znaA6m5P>
-                  <YYqi7YMkywwjRFe5Kim>DOUBLE</YYqi7YMkywwjRFe5Kim>
-                  <mO9gdYnZSuJR1LmL3vFI>600</mO9gdYnZSuJR1LmL3vFI>
-                  <FDXD43pkpmKenzTqtw4q class="java.awt.geom.Point2D$Double">
-                    <x>0.5866666666666667</x>
-                    <y>7.266666666666667</y>
                   </FDXD43pkpmKenzTqtw4q>
                   <ZhtdCmZro6yfqW1YjvaY></ZhtdCmZro6yfqW1YjvaY>
                 </abcde.jUXk7RQuOGb3SdQtr4pr>
@@ -3492,6 +3723,8 @@
           <abcde.EUvYgVl5kneaSPSsWHDb reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/KuQjagj4MdTpQIi0Ohsd/abcde.EUvYgVl5kneaSPSsWHDb[6]"/>
           <abcde.EUvYgVl5kneaSPSsWHDb reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/KuQjagj4MdTpQIi0Ohsd/abcde.EUvYgVl5kneaSPSsWHDb[7]"/>
           <abcde.EUvYgVl5kneaSPSsWHDb reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/KuQjagj4MdTpQIi0Ohsd/abcde.EUvYgVl5kneaSPSsWHDb[8]"/>
+          <abcde.EUvYgVl5kneaSPSsWHDb reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/KuQjagj4MdTpQIi0Ohsd/abcde.EUvYgVl5kneaSPSsWHDb[9]"/>
+          <abcde.EUvYgVl5kneaSPSsWHDb reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/KuQjagj4MdTpQIi0Ohsd/abcde.EUvYgVl5kneaSPSsWHDb[10]"/>
         </KuQjagj4MdTpQIi0Ohsd>
         <Z0WbnSGepwFh9BHWDA0g>
           <abcde.jUXk7RQuOGb3SdQtr4pr reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/Z0WbnSGepwFh9BHWDA0g/abcde.jUXk7RQuOGb3SdQtr4pr"/>
@@ -3501,7 +3734,6 @@
           <abcde.jUXk7RQuOGb3SdQtr4pr reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/Z0WbnSGepwFh9BHWDA0g/abcde.jUXk7RQuOGb3SdQtr4pr[5]"/>
           <abcde.jUXk7RQuOGb3SdQtr4pr reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/Z0WbnSGepwFh9BHWDA0g/abcde.jUXk7RQuOGb3SdQtr4pr[6]"/>
           <abcde.jUXk7RQuOGb3SdQtr4pr reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/Z0WbnSGepwFh9BHWDA0g/abcde.jUXk7RQuOGb3SdQtr4pr[7]"/>
-          <abcde.jUXk7RQuOGb3SdQtr4pr reference="../../jbFGuZwO3YVVN4TUFxMv/abcde.A2MdclfIIoMRhyjDBH22/yWmtn6d2doiKX4QxaSdU/Z0WbnSGepwFh9BHWDA0g/abcde.jUXk7RQuOGb3SdQtr4pr[8]"/>
         </Z0WbnSGepwFh9BHWDA0g>
       </ZhtdCmZro6yfqW1YjvaY>
       <yWmtn6d2doiKX4QxaSdU>SPN 1</yWmtn6d2doiKX4QxaSdU>
