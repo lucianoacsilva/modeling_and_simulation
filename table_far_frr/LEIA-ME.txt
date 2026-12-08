@@ -1,0 +1,5 @@
+Notebook: simulacao_complementar_grafico4_far_frr.ipynb
+
+As probabilidades e reputações são hipóteses sintéticas ilustrativas. Não apresentar os resultados como medições reais da arquitetura.
+Dependências: numpy, pandas, matplotlib.
+Execute todas as células em Jupyter Notebook ou JupyterLab.

@@ -1,0 +1,25 @@
+Scenario,Architecture,Metric,Mean,CI95_low,CI95_high,Repetitions
+S1 — Baseline,A1 — Não ponderado,FAR_pct,0.8761782788916755,0.8499932826615073,0.9023632751218438,100
+S1 — Baseline,A1 — Não ponderado,FRR_pct,0.11989250487128603,0.11027582428373008,0.12950918545884196,100
+S1 — Baseline,A1 — Não ponderado,Coverage_pct,98.71779999999998,98.6964115208355,98.73918847916447,100
+S1 — Baseline,A1 — Não ponderado,Abstention_pct,1.2822,1.2608115208355128,1.3035884791644872,100
+S1 — Baseline,A2 — Ponderado por reputação,FAR_pct,0.8761782788916755,0.8499932826615073,0.9023632751218438,100
+S1 — Baseline,A2 — Ponderado por reputação,FRR_pct,0.11989250487128603,0.11027582428373008,0.12950918545884196,100
+S1 — Baseline,A2 — Ponderado por reputação,Coverage_pct,98.71779999999998,98.6964115208355,98.73918847916447,100
+S1 — Baseline,A2 — Ponderado por reputação,Abstention_pct,1.2822,1.2608115208355128,1.3035884791644872,100
+S2 — Agente de baixa confiabilidade,A1 — Não ponderado,FAR_pct,2.64913394893644,2.6069823001835344,2.6912855976893457,100
+S2 — Agente de baixa confiabilidade,A1 — Não ponderado,FRR_pct,0.5346982169153024,0.5140225758340754,0.5553738579965294,100
+S2 — Agente de baixa confiabilidade,A1 — Não ponderado,Coverage_pct,96.99639999999998,96.96964519322634,97.02315480677362,100
+S2 — Agente de baixa confiabilidade,A1 — Não ponderado,Abstention_pct,3.0036,2.9768451932263575,3.0303548067736426,100
+S2 — Agente de baixa confiabilidade,A2 — Ponderado por reputação,FAR_pct,0.3972109151708588,0.3794843996277897,0.41493743071392797,100
+S2 — Agente de baixa confiabilidade,A2 — Ponderado por reputação,FRR_pct,0.045331755207756376,0.039598965939412874,0.05106454447609988,100
+S2 — Agente de baixa confiabilidade,A2 — Ponderado por reputação,Coverage_pct,92.13850000000001,92.08912536949634,92.18787463050367,100
+S2 — Agente de baixa confiabilidade,A2 — Ponderado por reputação,Abstention_pct,7.861499999999999,7.81212536949633,7.910874630503667,100
+S3 — Consenso equilibrado/ambíguo,A1 — Não ponderado,FAR_pct,44.86426992920231,44.73160391855202,44.9969359398526,100
+S3 — Consenso equilibrado/ambíguo,A1 — Não ponderado,FRR_pct,44.803058756288365,44.67117997278207,44.93493753979466,100
+S3 — Consenso equilibrado/ambíguo,A1 — Não ponderado,Coverage_pct,90.6441,90.57765179525238,90.71054820474761,100
+S3 — Consenso equilibrado/ambíguo,A1 — Não ponderado,Abstention_pct,9.3559,9.28945179525238,9.422348204747621,100
+S3 — Consenso equilibrado/ambíguo,A2 — Ponderado por reputação,FAR_pct,44.86426992920231,44.73160391855202,44.9969359398526,100
+S3 — Consenso equilibrado/ambíguo,A2 — Ponderado por reputação,FRR_pct,44.803058756288365,44.67117997278207,44.93493753979466,100
+S3 — Consenso equilibrado/ambíguo,A2 — Ponderado por reputação,Coverage_pct,90.6441,90.57765179525238,90.71054820474761,100
+S3 — Consenso equilibrado/ambíguo,A2 — Ponderado por reputação,Abstention_pct,9.3559,9.28945179525238,9.422348204747621,100
